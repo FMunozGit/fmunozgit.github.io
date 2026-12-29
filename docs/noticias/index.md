@@ -7,4 +7,4 @@ hide:
 Resumen de novedades, vulnerabilidades recientes y actualidad del sector.
 
 ## Últimas noticias
-* *(Próximamente tu primera entrada)*
+* *Cómo analizar una alerta crítica: noticias/2026-12-29-primera-noticia.md*
