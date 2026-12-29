@@ -1,31 +1,39 @@
-/* Paleta personalizada CiberLab (basada en el logo) */
+/* Paleta personalizada CiberLab */
 :root {
-  --md-primary-fg-color: #0B131E;        /* Mismo color que el fondo del logo */
+  --md-primary-fg-color: #070D15;        /* Igualado al borde oscuro del logo */
   --md-primary-fg-color--light: #1C2A3A;
-  --md-primary-fg-color--dark: #070D15;
+  --md-primary-fg-color--dark: #05090F;
 
-  --md-accent-fg-color: #33D18E;         /* Enlaces al pasar el ratón y resaltados */
+  --md-accent-fg-color: #33D18E;         /* Verde esmeralda */
   --md-accent-fg-color--transparent: rgba(51, 209, 142, 0.15);
 }
 
 [data-md-color-scheme="slate"] {
-  --md-default-bg-color: #0B131E;        /* Fondo de la página */
+  --md-default-bg-color: #0B131E;        /* Fondo principal de la página */
   --md-default-fg-color: #F0F4F8;        /* Texto principal */
   --md-default-fg-color--light: #9FB1C6; /* Texto secundario */
 
   --md-code-bg-color: #141F2E;           /* Fondo de bloques de código */
-  --md-typeset-a-color: #34B6F0;         /* Color de enlaces */
+  --md-typeset-a-color: #34B6F0;         /* Enlaces en cian */
 }
 
-/* Degradado sutil en la barra de navegación superior como el borde del hexágono */
+/* Línea degradada bajo la cabecera */
 .md-header {
+  background-color: #070D15 !important;
   border-bottom: 2px solid;
   border-image: linear-gradient(90deg, #33D18E, #34B6F0) 1;
 }
 
-/* Integrar mejor el logo en la barra */
-.md-header__button.md-logo img,
-.md-header__button.md-logo svg {
-  height: 1.8rem;
-  border-radius: 6px;
+/* Igualar también la fila de pestañas (Inicio / Write-ups) */
+.md-tabs {
+  background-color: #070D15 !important;
+}
+
+/* Integrar el logo: más grande y sin esquinas cuadradas */
+.md-header__button.md-logo img {
+  height: 2rem;
+  width: 2rem;
+  border-radius: 50%;       /* Si prefieres hexágono, borra esta línea y usa clip-path abajo */
+  object-fit: cover;
+  /* clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%); */
 }
