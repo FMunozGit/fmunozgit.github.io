@@ -8,7 +8,7 @@ Blog personal de ciberseguridad, hacking ético y resolución de laboratorios.
 
 ## Sobre mí
 
-<img src="assets/avatar.jpeg" alt="Fran Muñoz" width="110" style="border-radius: 50%; float: left; margin-right: 16px;">
+<img src="assets/avatar.jpg" alt="Fran Muñoz" width="110" style="border-radius: 50%; float: left; margin-right: 16px;">
 
 Soy **Fran Muñoz**, estudiante de Ingeniería de Ciberseguridad. En **CiberLab** documento lo que aprendo en el día a día: noticias relevantes del sector, apuntes técnicos y *write-ups* de laboratorios y retos prácticos.
 
