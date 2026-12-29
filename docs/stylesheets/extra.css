@@ -1,7 +1,8 @@
+/* Paleta personalizada CiberLab (basada en el logo) */
 :root {
-  --md-primary-fg-color: #1C2A3A;        /* Barra superior e interfaz principal */
-  --md-primary-fg-color--light: #2A3D54;
-  --md-primary-fg-color--dark: #0B131E;
+  --md-primary-fg-color: #0B131E;        /* Mismo color que el fondo del logo */
+  --md-primary-fg-color--light: #1C2A3A;
+  --md-primary-fg-color--dark: #070D15;
 
   --md-accent-fg-color: #33D18E;         /* Enlaces al pasar el ratón y resaltados */
   --md-accent-fg-color--transparent: rgba(51, 209, 142, 0.15);
@@ -16,7 +17,15 @@
   --md-typeset-a-color: #34B6F0;         /* Color de enlaces */
 }
 
+/* Degradado sutil en la barra de navegación superior como el borde del hexágono */
 .md-header {
   border-bottom: 2px solid;
   border-image: linear-gradient(90deg, #33D18E, #34B6F0) 1;
+}
+
+/* Integrar mejor el logo en la barra */
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  height: 1.8rem;
+  border-radius: 6px;
 }
