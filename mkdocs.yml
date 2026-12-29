@@ -28,3 +28,11 @@ nav:
       - Resumen: noticias/index.md
   - Write-ups:
       - Ejemplo: writeups/ejemplo.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/FMunozGit
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/fran-mu%C3%B1oz-git/
+    - icon: fontawesome/brands/x
