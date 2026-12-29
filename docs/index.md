@@ -7,7 +7,9 @@ hide:
 Blog personal de ciberseguridad, hacking ético y resolución de laboratorios.
 
 ##Sobre mí
-Estudiante de Ingeniería de Ciberseguridad. Aquí documento mis apuntes, noticias relevantes y write-ups de laboratorios y CTFs.
+Soy **Fran Muñoz**, estudiante de Ingeniería de Ciberseguridad. En **CiberLab** documento lo que aprendo en el día a día: noticias relevantes del sector, apuntes técnicos y *write-ups* de laboratorios y retos prácticos.
+
+Todo el contenido publicado aquí tiene fines educativos y de defensa; las pruebas se realizan únicamente en entornos autorizados.
 
 ## Últimos artículos
 * [Ejemplo de write-up](writeups/ejemplo.md)
