@@ -26,6 +26,7 @@ nav:
   - Inicio: index.md
   - Noticias:
       - Resumen: noticias/index.md
+      - Cómo analizar una alerta crítica: noticias/2026-12-29-primera-noticia.md
   - Write-ups:
       - Ejemplo: writeups/ejemplo.md
 
