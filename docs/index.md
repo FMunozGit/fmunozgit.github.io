@@ -1,6 +1,7 @@
 ---
 hide:
   - navigation
+  - toc
 ---
 # Bienvenido a CiberLab
 Blog personal de ciberseguridad, hacking ético y resolución de laboratorios.
