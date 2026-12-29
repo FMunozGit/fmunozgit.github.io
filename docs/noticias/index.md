@@ -6,5 +6,5 @@ hide:
 # Noticias de Ciberseguridad
 Resumen de novedades, vulnerabilidades recientes y actualidad del sector.
 
-## Últimas noticias
-* Cómo analizar una alerta crítica: noticias/2026-12-29-primera-noticia.md
+## Últimos artículos
+* [Noticias: Cómo analizar una alerta crítica](noticias/2026-12-29-analizar-alerta-critica-en-5-minutos.md)
