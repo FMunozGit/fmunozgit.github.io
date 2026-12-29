@@ -17,4 +17,4 @@ Todo el contenido publicado aquí tiene fines educativos y de defensa; las prueb
 <div style="clear: both;"></div>
 
 ## Últimos artículos
-* [Noticias: Cómo analizar una alerta crítica](noticias/2026-12-29-primera-noticia.md)
+* [Noticias: Cómo analizar una alerta crítica](noticias/2026-12-29-analizar-alerta-critica-en-5-minutos.md)
