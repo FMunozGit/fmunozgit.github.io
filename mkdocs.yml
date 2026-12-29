@@ -24,4 +24,7 @@ markdown_extensions:
 
 nav:
   - Inicio: index.md
-  - Write-ups: writeups/ejemplo.md
+  - Noticias:
+      - Resumen: noticias/index.md
+  - Write-ups:
+      - Ejemplo: writeups/ejemplo.md
