@@ -1,0 +1,22 @@
+:root {
+  --md-primary-fg-color: #1C2A3A;        /* Barra superior e interfaz principal */
+  --md-primary-fg-color--light: #2A3D54;
+  --md-primary-fg-color--dark: #0B131E;
+
+  --md-accent-fg-color: #33D18E;         /* Enlaces al pasar el ratón y resaltados */
+  --md-accent-fg-color--transparent: rgba(51, 209, 142, 0.15);
+}
+
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #0B131E;        /* Fondo de la página */
+  --md-default-fg-color: #F0F4F8;        /* Texto principal */
+  --md-default-fg-color--light: #9FB1C6; /* Texto secundario */
+
+  --md-code-bg-color: #141F2E;           /* Fondo de bloques de código */
+  --md-typeset-a-color: #34B6F0;         /* Color de enlaces */
+}
+
+.md-header {
+  border-bottom: 2px solid;
+  border-image: linear-gradient(90deg, #33D18E, #34B6F0) 1;
+}
