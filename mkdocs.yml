@@ -1,0 +1,22 @@
+site_name: CiberLab - FMunozGit
+site_url: https://fmunozgit.github.io/
+theme:
+  name: material
+  language: es
+  palette:
+    scheme: slate
+    primary: green
+    accent: lime
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+
+nav:
+  - Inicio: index.md
+  - Write-ups: writeups/ejemplo.md
