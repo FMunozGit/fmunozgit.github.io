@@ -7,12 +7,15 @@ theme:
   favicon: assets/logo.png
   palette:
     scheme: slate
-    primary: green
-    accent: lime
+    primary: custom
+    accent: custom
   features:
     - navigation.tabs
     - navigation.sections
     - content.code.copy
+
+extra_css:
+  - stylesheets/extra.css
 
 markdown_extensions:
   - pymdownx.highlight:
