@@ -1,6 +1,6 @@
 site_name: CiberLab - FMunozGit
 site_url: https://fmunozgit.github.io/
-  theme:
+theme:
   name: material
   language: es
   logo: assets/logo.png
