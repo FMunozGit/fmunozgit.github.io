@@ -12,4 +12,4 @@ Soy **Fran Muñoz**, estudiante de Ingeniería de Ciberseguridad. En **CiberLab*
 Todo el contenido publicado aquí tiene fines educativos y de defensa; las pruebas se realizan únicamente en entornos autorizados.
 
 ## Últimos artículos
-* [Ejemplo de write-up](writeups/ejemplo.md)
+* [Noticias](Cómo analizar una alerta crítica: noticias/2026-12-29-primera-noticia.md)
